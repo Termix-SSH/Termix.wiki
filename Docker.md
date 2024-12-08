@@ -2,7 +2,7 @@
 > Currently only a ```linux/amd64``` tag is present. This will be updated soon.
 
 # Docker Command Line
-```bash
+```sh
 docker run -d \
   -p 8080:8080 \
   --name termix-app \
@@ -20,3 +20,7 @@ services:
     ports:
       - "8080:8080" # Port for nginx web-app (frontend)
 #     - "8081:8081" # Port for SSH WebSocket, does not need to be open (backend)
+```
+```sh
+docker-compose up -d
+```
