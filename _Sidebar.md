@@ -2,4 +2,4 @@
 
 - Install Guide (Self-hosted)
   - [Docker](Docker)
-  - [Manual](#manual-build)
+  - [Manual](Manual)
