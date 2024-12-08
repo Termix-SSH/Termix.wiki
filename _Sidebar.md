@@ -1,4 +1,4 @@
-[Home](#home)
+[Home](#Home)
 
 - Install Guide
   - [Docker](#docker-build)
