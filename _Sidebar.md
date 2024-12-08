@@ -1,4 +1,3 @@
-# Installation Guide
-
-- [Install with Manual Build](#manual-build)
-- [Install with Docker Build](#docker-build)
+- Install Guide
+  - [Docker](#docker-build)
+  - [Manual](#manual-build)
