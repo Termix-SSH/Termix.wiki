@@ -1,5 +1,5 @@
 [Home](Home)
 
-- Install Guide
+- Install Guide (Self-hosting)
   - [Docker](Docker)
   - [Manual](#manual-build)
