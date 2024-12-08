@@ -1,3 +1,3 @@
-Welcome to the Termix wiki! (In progress)
+# Welcome to the Termix wiki!
 
-See the sidebar for info on installation.
+See the sidebar for info on installation and others.
