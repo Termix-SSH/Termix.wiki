@@ -2,7 +2,7 @@ Required Packages
 * NPM
 * NodeJS
 
-Clone the repo then run the following commands.
+Clone the repo then run the following commands:
 ```sh
 npm install
 npm run build
