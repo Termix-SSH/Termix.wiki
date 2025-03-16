@@ -6,7 +6,7 @@ docker volume create mongodb-data
 docker run -d \
   --name termix \
   --restart unless-stopped \
-  -p 3800:8080 \
+  -p 8080:8080 \
   -v mongodb-data:/data/db \
   -e SALT="2v.F7!6a!jIzmJsu|[)h61$ZMXs;,i+~" \
   ghcr.io/lukegus/termix:latest
@@ -20,7 +20,7 @@ services:
     container_name: termix
     restart: unless-stopped
     ports:
-      - "3800:8080"
+      - "8080:8080"
     volumes:
       - mongodb-data:/data/db
     environment:
