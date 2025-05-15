@@ -1,8 +1,5 @@
 Docker Command Line
 ```sh
-docker volume create mongodb-data
-```
-```sh
 docker run -d \
   --name termix \
   --restart unless-stopped \
